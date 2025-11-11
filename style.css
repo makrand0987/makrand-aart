@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff9afc, #fad0c4);
+  color: #222;
+  text-align: center;
+}
+
+header {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  border-bottom: 2px solid white;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #fff;
+  text-shadow: 0 0 10px #ff4da6;
+}
+
+.photos .gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 1rem auto;
+}
+
+.photos img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid white;
+  box-shadow: 0 0 15px hsla(217, 100%, 65%, 0.454);
+  transition: transform 0.3s;
+}
+
+.photos img:hover {
+  transform: scale(1.05);
+}
+
+section {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  margin: 1.5rem;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.pros-cons {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.pros, .cons {
+  width: 40%;
+  background: rgba(255, 255, 255, 0.3);
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+footer {
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.2);
+  color: white;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border-top: 2px solid white;
+}
+
